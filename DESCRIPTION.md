@@ -1,4 +1,4 @@
-# <p align="center" style="text-align: center;"><img alt="Banner" src="https://i.ibb.co/QvKbNXW6/Create-Tailwind-Title.png"></p>
+# <p align="center" style="text-align: center;"><img alt="Banner" src="https://cdn.jsdelivr.net/gh/aspctt/create-tailwind@main/assets/title.png"></p>
 
 <p align="center" style="text-align: center;"><img alt="Available for" src="https://img.shields.io/badge/Available_for-1.21.1-blue"> <img alt="Requires" src="https://img.shields.io/badge/Requires-Create_6.0.x-blueviolet"> <img alt="License" src="https://img.shields.io/badge/License-GPL--3.0--only_code,_ARR_assets-red"></p>
 
@@ -10,7 +10,7 @@
 
 Create: Tailwind adds compact jetpacks and boosters that run on compressed air. Worn alone, they let you fly as if you're in creative mode. Worn with an elytra, they become a booster instead! So far there is only one but more to come.
 
-<p align="center" style="text-align: center;"><img alt="Flying - Up" src="https://i.ibb.co/8L25rTd9/Create-Tailwind-Flying-Up.png"></p>
+<p align="center" style="text-align: center;"><img alt="Flying - Up" src="https://cdn.jsdelivr.net/gh/aspctt/create-tailwind@main/assets/showcase-flying-up.png"></p>
 
 ### The Netherite Jetpack
 
